@@ -81,14 +81,16 @@ function coverShot(game) {
 function buildShot(game) {
   loadScene(game, 0);
   game.session.phase = 'build';
-  rebuildFrom(game, trussBridge().slice(0, 11));
+  // A clean girder deck most of the way across the chasm, with a girder on the
+  // cursor mid-drag: the next span about to be laid onto the far ledge.
+  rebuildFrom(game, trussBridge().slice(0, 5));
   game.blueprint.selected = 'girder';
-  game.blueprint.cursor = { x: 8.1, y: 0.15 };
-  game.blueprint.start = { x: 5.5, y: 0.15 };
+  game.blueprint.cursor = { x: 10.5, y: 0.15 };
+  game.blueprint.start = { x: 8.1, y: 0.15 };
   game.blueprint.dragging = true;
   game.blueprint.snapped = true;
-  settle(game, 26);
-  snapCamera(game.camera, 4.2, 2.2, 30);
+  settle(game, 10);
+  snapCamera(game.camera, 4.6, 2.0, 31);
   return { title: 'GIRDERFALL - build mode', wordmark: false };
 }
 
