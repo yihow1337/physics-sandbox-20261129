@@ -1,0 +1,10 @@
+{
+  "comment": "How each screenshot in screenshots/ was rendered: the game's own deterministic shot modes, opened in headless Chrome at a 1280x720 viewport and compressed to JPEG. The first by name is the cover. Reproduce any of them with `node serve.ts` then the query shown.",
+  "viewport": { "width": 1280, "height": 720 },
+  "shots": [
+    { "name": "1-cover.jpg", "query": "?shot=cover&seed=7", "shows": "a counterweight thrower felling the keep: built parts in motion, the stonework mid-collapse, the spawn toolbar and the paid-out contract" },
+    { "name": "2-build.jpg", "query": "?shot=build&seed=7", "shows": "build mode: the blueprint grid, a girder mid-drag with its length and cost, the snap ring, the delivery pad and the toolbar" },
+    { "name": "3-flight.jpg", "query": "?shot=flight&seed=7", "shows": "a rocket sled mid-flight crossing the beacon line on twin exhaust columns" },
+    { "name": "4-haul.jpg", "query": "?shot=haul&seed=7", "shows": "the scrap yard: a motorised cart barrelling into the scrap heap, blocks scattering" }
+  ]
+}

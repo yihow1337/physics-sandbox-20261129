@@ -1,0 +1,52 @@
+/* The page is only a frame for the canvas: letterbox it, keep its aspect, and get out
+   of the way. Everything the player sees is drawn by the game. */
+
+:root {
+  color-scheme: dark;
+  --void: #05070d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--void);
+  color: #e8eef8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+#frame {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+#stage {
+  display: block;
+  width: min(100vw, 177.78vh);
+  height: min(56.25vw, 100vh);
+  background: #05070d;
+  image-rendering: auto;
+  box-shadow: 0 0 0 1px rgba(126, 212, 255, 0.18), 0 24px 70px rgba(0, 0, 0, 0.7);
+  cursor: crosshair;
+}
+
+body[data-shot] #stage {
+  box-shadow: none;
+}
+
+.fallback {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
